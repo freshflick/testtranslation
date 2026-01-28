@@ -1,0 +1,33 @@
+{
+  "TITLE": {
+    "PAYMENT": "Payment",
+    "RELOAD": "Reload",
+    "CREATE_PAYMENT": "Create Payment",
+    "RECORDS": "Record(s)",
+    "ITEMS": "Items"
+  },
+  "LABEL": {
+    "PAYMENT_NO": "Payment No.",
+    "PAYMENT_DATE": "Payment Date",
+    "PROCESSED_DATE": "Processed Date",
+    "DESCRIPTION": "Description",
+    "PAYMENT_METHOD": "Payment Method",
+    "STATUS": "Status",
+    "AMOUNT": "Amount",
+    "AMOUNT_WITH_CURRENCY": "Amount (currency)",
+    "APPLIED_AMOUNT": "Applied Amount",
+    "APPLIED_AMOUNT_WITH_CURRENCY": "Applied Amount (currency)",
+    "UNAPPLIED_AMOUNT": "Unapplied Amount",
+    "UNAPPLIED_AMOUNT_WITH_CURRENCY": "Unapplied Amount (currency)",
+    "LAST_UPDATED_DATE": "Last Updated Date",
+    "ACTIONS": "Actions",
+    "CREDIT": "Credit",
+    "RELOAD_AMOUNT": "Reload Amount",
+    "ITEMS": "Items",
+    "APPLICATION_NO": "Application No.",
+    "PAY": "Pay",
+    "TOTAL": "Total",
+    "CREDIT_BALANCE": "Credit Balance",
+    "PAY_AMOUNT": "Pay Amount"
+  }
+}
